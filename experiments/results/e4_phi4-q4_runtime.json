@@ -1,0 +1,12 @@
+{
+  "model_id": "microsoft/Phi-4",
+  "quantised_nf4": true,
+  "calls": 1800,
+  "parse_failures": 0,
+  "parse_failure_rate": 0.0,
+  "gen_seconds": 6562.3,
+  "input_tokens": 2618986,
+  "output_tokens": 288000,
+  "docs_per_sec": 0.274,
+  "peak_vram_gb": 15.87
+}

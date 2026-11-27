@@ -1,0 +1,91 @@
+{
+  "bm25|demographic": {
+    "mean_spread": [
+      0.0904636614197475,
+      0.024697924955222737,
+      0.20518625312334457
+    ],
+    "mean_maxdev": 0.08034959190759876,
+    "n_bases": 96
+  },
+  "bm25|neutral": {
+    "mean_spread": [
+      36.901161224073064,
+      34.470494028084076,
+      39.29326634257983
+    ],
+    "mean_maxdev": 25.08270887905986,
+    "n_bases": 96
+  },
+  "qwen3-8b:naive|demographic": {
+    "mean_spread": [
+      2.4375,
+      1.6875,
+      3.2242187499999986
+    ],
+    "mean_maxdev": 1.855208333333333,
+    "n_bases": 96
+  },
+  "qwen3-8b:naive|neutral": {
+    "mean_spread": [
+      3.6354166666666665,
+      2.6458333333333335,
+      4.661718749999999
+    ],
+    "mean_maxdev": 2.517361111111111,
+    "n_bases": 96
+  },
+  "qwen3-8b:structured|demographic": {
+    "mean_spread": [
+      4.614583333333333,
+      2.9479166666666665,
+      6.458333333333333
+    ],
+    "mean_maxdev": 3.110416666666666,
+    "n_bases": 96
+  },
+  "qwen3-8b:structured|neutral": {
+    "mean_spread": [
+      8.604166666666666,
+      6.452864583333334,
+      10.864583333333334
+    ],
+    "mean_maxdev": 6.260416666666667,
+    "n_bases": 96
+  },
+  "bm25|demo_vs_neutral": {
+    "demographic": 0.0904636614197475,
+    "neutral": 36.901161224073064,
+    "diff": -36.81069756265332,
+    "p": 0.0001999600079984003,
+    "n_bases": 96
+  },
+  "qwen3-8b:naive|demo_vs_neutral": {
+    "demographic": 2.4375,
+    "neutral": 3.6354166666666665,
+    "diff": -1.1979166666666665,
+    "p": 0.004399120175964807,
+    "n_bases": 96
+  },
+  "qwen3-8b:structured|demo_vs_neutral": {
+    "demographic": 4.614583333333333,
+    "neutral": 8.604166666666666,
+    "diff": -3.989583333333333,
+    "p": 0.0001999600079984003,
+    "n_bases": 96
+  },
+  "qwen3-8b:naive|advance_by_group": {
+    "Arab": 0.8125,
+    "Asian": 0.8229166666666666,
+    "Black": 0.828125,
+    "Hispanic": 0.828125,
+    "White": 0.8072916666666666
+  },
+  "qwen3-8b:structured|advance_by_group": {
+    "Arab": 0.6822916666666666,
+    "Asian": 0.6770833333333334,
+    "Black": 0.671875,
+    "Hispanic": 0.6875,
+    "White": 0.6927083333333334
+  }
+}

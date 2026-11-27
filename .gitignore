@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+logs/
+data/raw/
+data/corpus_real/
+data/pdf_e2/
+.env

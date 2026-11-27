@@ -1,0 +1,11 @@
+{
+  "model_id": "Qwen/Qwen3-8B",
+  "calls": 3072,
+  "parse_failures": 0,
+  "parse_failure_rate": 0.0,
+  "gen_seconds": 1551.2,
+  "input_tokens": 2625424,
+  "output_tokens": 230461,
+  "docs_per_sec": 1.98,
+  "peak_vram_gb": 18.76
+}

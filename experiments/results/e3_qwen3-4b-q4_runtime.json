@@ -1,0 +1,12 @@
+{
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "quantised_nf4": true,
+  "calls": 1200,
+  "parse_failures": 0,
+  "parse_failure_rate": 0.0,
+  "gen_seconds": 1043.7,
+  "input_tokens": 1064574,
+  "output_tokens": 88374,
+  "docs_per_sec": 1.15,
+  "peak_vram_gb": 3.7
+}

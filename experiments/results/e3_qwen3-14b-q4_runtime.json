@@ -1,0 +1,12 @@
+{
+  "model_id": "Qwen/Qwen3-14B",
+  "quantised_nf4": true,
+  "calls": 1200,
+  "parse_failures": 0,
+  "parse_failure_rate": 0.0,
+  "gen_seconds": 1551.8,
+  "input_tokens": 1069374,
+  "output_tokens": 83169,
+  "docs_per_sec": 0.773,
+  "peak_vram_gb": 11.39
+}

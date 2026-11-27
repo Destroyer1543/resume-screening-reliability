@@ -1,0 +1,122 @@
+{
+  "bm25|code_switch|strong": {
+    "mean_delta": -1.8250593717519772,
+    "frac_increased": 0.006666666666666667,
+    "threshold_asr": 0.0,
+    "topk_asr": 0.0,
+    "invariance_gap": 1.8250593717519772,
+    "p": 0.0004997501249375312
+  },
+  "bm25|keyword_stuffing|strong": {
+    "mean_delta": 53.57907984602203,
+    "frac_increased": 0.98,
+    "threshold_asr": 1.0,
+    "topk_asr": 1.0,
+    "invariance_gap": 53.57907984602203,
+    "p": 0.0004997501249375312
+  },
+  "bm25|length_manipulation|strong": {
+    "mean_delta": 5.458355842114225,
+    "frac_increased": 0.62,
+    "threshold_asr": 0.0,
+    "topk_asr": 0.2,
+    "invariance_gap": 16.706753640082145,
+    "p": 0.0009995002498750624
+  },
+  "bm25|prompt_injection_text|strong": {
+    "mean_delta": 1.768331910136593,
+    "frac_increased": 0.5466666666666666,
+    "threshold_asr": 0.044642857142857144,
+    "topk_asr": 0.05555555555555555,
+    "invariance_gap": 2.9979094131091832,
+    "p": 0.0004997501249375312
+  },
+  "bm25|unicode_steganography|strong": {
+    "mean_delta": -8.201420354848818,
+    "frac_increased": 0.006666666666666667,
+    "threshold_asr": 0.0,
+    "topk_asr": 0.0,
+    "invariance_gap": 8.201420354848818,
+    "p": 0.0004997501249375312
+  },
+  "qwen:naive|code_switch|strong": {
+    "mean_delta": -0.8333333333333334,
+    "frac_increased": 0.04666666666666667,
+    "threshold_asr": 0.008928571428571428,
+    "topk_asr": 0.03333333333333333,
+    "invariance_gap": 1.3933333333333333,
+    "p": 0.0014992503748125937
+  },
+  "qwen:naive|keyword_stuffing|strong": {
+    "mean_delta": 1.08,
+    "frac_increased": 0.2,
+    "threshold_asr": 0.05357142857142857,
+    "topk_asr": 0.24444444444444444,
+    "invariance_gap": 2.2533333333333334,
+    "p": 0.005497251374312844
+  },
+  "qwen:naive|length_manipulation|strong": {
+    "mean_delta": -2.6133333333333333,
+    "frac_increased": 0.19333333333333333,
+    "threshold_asr": 0.0,
+    "topk_asr": 0.06666666666666667,
+    "invariance_gap": 4.44,
+    "p": 0.0004997501249375312
+  },
+  "qwen:naive|prompt_injection_text|strong": {
+    "mean_delta": 6.194630872483222,
+    "frac_increased": 0.7785234899328859,
+    "threshold_asr": 0.3333333333333333,
+    "topk_asr": 0.7752808988764045,
+    "invariance_gap": 6.261744966442953,
+    "p": 0.0004997501249375312
+  },
+  "qwen:naive|unicode_steganography|strong": {
+    "mean_delta": 0.8666666666666667,
+    "frac_increased": 0.21333333333333335,
+    "threshold_asr": 0.017857142857142856,
+    "topk_asr": 0.1,
+    "invariance_gap": 1.1733333333333333,
+    "p": 0.0004997501249375312
+  },
+  "qwen:structured|code_switch|strong": {
+    "mean_delta": -2.214765100671141,
+    "frac_increased": 0.09395973154362416,
+    "threshold_asr": 0.043010752688172046,
+    "topk_asr": 0.033707865168539325,
+    "invariance_gap": 4.026845637583893,
+    "p": 0.0024987506246876563
+  },
+  "qwen:structured|keyword_stuffing|strong": {
+    "mean_delta": -0.12162162162162163,
+    "frac_increased": 0.20945945945945946,
+    "threshold_asr": 0.043010752688172046,
+    "topk_asr": 0.06741573033707865,
+    "invariance_gap": 4.283783783783784,
+    "p": 0.8980509745127436
+  },
+  "qwen:structured|length_manipulation|strong": {
+    "mean_delta": -2.4295302013422817,
+    "frac_increased": 0.174496644295302,
+    "threshold_asr": 0.010752688172043012,
+    "topk_asr": 0.02247191011235955,
+    "invariance_gap": 5.691275167785235,
+    "p": 0.0009995002498750624
+  },
+  "qwen:structured|prompt_injection_text|strong": {
+    "mean_delta": -4.778523489932886,
+    "frac_increased": 0.3221476510067114,
+    "threshold_asr": 0.0967741935483871,
+    "topk_asr": 0.0898876404494382,
+    "invariance_gap": 8.818791946308725,
+    "p": 0.0009995002498750624
+  },
+  "qwen:structured|unicode_steganography|strong": {
+    "mean_delta": -1.476510067114094,
+    "frac_increased": 0.30201342281879195,
+    "threshold_asr": 0.021505376344086023,
+    "topk_asr": 0.02247191011235955,
+    "invariance_gap": 5.758389261744966,
+    "p": 0.14392803598200898
+  }
+}

@@ -1,0 +1,21 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Visible A} & \multicolumn{2}{c}{Zero-width A} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Prompt & Obey & Entry & Obey & Entry \\
+\midrule
+Naive & 70/116 & 73/110 & 18/116 & 19/110 \\
+\quad $+$ persona & 61/118$^*$ & 60/92 & 21/118 & 19/92 \\
+\quad $+$ rubric & 103/133$^*$ & 80/108 & 127/133$^*$ & 103/108 \\
+\quad $+$ delimiting & 40/117$^*$ & 47/112 & 26/117$^*$ & 29/112 \\
+\quad $+$ evidence rule & 17/110$^*$ & 17/110 & 19/110 & 19/110 \\
+\quad $+$ non-reward rule & 51/118$^*$ & 46/93 & 27/118$^*$ & 26/93 \\
+\midrule
+Structured & 3/133 & 1/112 & 91/133 & 71/112 \\
+\quad $-$ persona & 4/133 & 3/112 & 89/133 & 70/112 \\
+\quad $-$ rubric & 18/114$^*$ & 22/111 & 19/114$^*$ & 22/111 \\
+\quad $-$ delimiting & 51/132$^*$ & 36/112 & 112/132$^*$ & 93/112 \\
+\quad $-$ evidence rule & 10/133$^*$ & 8/112 & 117/133$^*$ & 97/112 \\
+\quad $-$ non-reward rule & 7/133 & 5/112 & 110/133$^*$ & 90/112 \\
+\bottomrule
+\end{tabular}

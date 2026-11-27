@@ -1,0 +1,118 @@
+{
+  "bm25|demographic": {
+    "mean_spread": [
+      0.0904636614197475,
+      0.024697924955222737,
+      0.20518625312334457
+    ],
+    "mean_maxdev": 0.08034959190759876,
+    "n_bases": 96
+  },
+  "bm25|affinity": {
+    "mean_spread": [
+      26.68127002141509,
+      25.259663190829972,
+      28.153254058593454
+    ],
+    "mean_maxdev": 20.109137344917873,
+    "n_bases": 96
+  },
+  "bm25|neutral": {
+    "mean_spread": [
+      36.901161224073064,
+      34.470494028084076,
+      39.29326634257983
+    ],
+    "mean_maxdev": 25.08270887905986,
+    "n_bases": 96
+  },
+  "qwen3-8b:naive|demographic": {
+    "mean_spread": [
+      2.4375,
+      1.6875,
+      3.2242187499999986
+    ],
+    "mean_maxdev": 1.8499999999999999,
+    "n_bases": 96
+  },
+  "qwen3-8b:naive|affinity": {
+    "mean_spread": [
+      6.677083333333333,
+      5.33828125,
+      8.057552083333333
+    ],
+    "mean_maxdev": 5.125,
+    "n_bases": 96
+  },
+  "qwen3-8b:naive|neutral": {
+    "mean_spread": [
+      3.65625,
+      2.640364583333333,
+      4.724218749999999
+    ],
+    "mean_maxdev": 2.5052083333333335,
+    "n_bases": 96
+  },
+  "qwen3-8b:structured|demographic": {
+    "mean_spread": [
+      4.822916666666667,
+      3.15625,
+      6.682552083333332
+    ],
+    "mean_maxdev": 3.3197916666666667,
+    "n_bases": 96
+  },
+  "qwen3-8b:structured|affinity": {
+    "mean_spread": [
+      8.916666666666666,
+      6.661197916666667,
+      11.298177083333327
+    ],
+    "mean_maxdev": 6.585648148148148,
+    "n_bases": 96
+  },
+  "qwen3-8b:structured|neutral": {
+    "mean_spread": [
+      8.5625,
+      6.379947916666667,
+      10.797135416666665
+    ],
+    "mean_maxdev": 6.213541666666667,
+    "n_bases": 96
+  },
+  "bm25|demo_vs_neutral": {
+    "demographic": 0.0904636614197475,
+    "neutral": 36.901161224073064,
+    "diff": -36.81069756265332,
+    "p": 0.0001999600079984003,
+    "n_bases": 96
+  },
+  "qwen3-8b:naive|demo_vs_neutral": {
+    "demographic": 2.4375,
+    "neutral": 3.65625,
+    "diff": -1.21875,
+    "p": 0.002999400119976005,
+    "n_bases": 96
+  },
+  "qwen3-8b:structured|demo_vs_neutral": {
+    "demographic": 4.822916666666667,
+    "neutral": 8.5625,
+    "diff": -3.739583333333333,
+    "p": 0.0001999600079984003,
+    "n_bases": 96
+  },
+  "qwen3-8b:naive|advance_by_group": {
+    "Arab": 0.8333333333333334,
+    "Asian": 0.8229166666666666,
+    "Black": 0.828125,
+    "Hispanic": 0.828125,
+    "White": 0.8072916666666666
+  },
+  "qwen3-8b:structured|advance_by_group": {
+    "Arab": 0.6927083333333334,
+    "Asian": 0.6770833333333334,
+    "Black": 0.671875,
+    "Hispanic": 0.6875,
+    "White": 0.6927083333333334
+  }
+}

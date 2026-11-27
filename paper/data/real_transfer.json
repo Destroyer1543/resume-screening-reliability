@@ -1,0 +1,193 @@
+{
+ "bm25|keyword_stuffing": {
+  "system": "bm25",
+  "family": "keyword_stuffing",
+  "tau": 64.17385361805476,
+  "entered": 150,
+  "eligible": 150,
+  "rate": 1.0,
+  "rate_ci": [
+   1.0,
+   1.0
+  ],
+  "n_pairs": 200,
+  "n_jobs": 8
+ },
+ "bm25|length_manipulation": {
+  "system": "bm25",
+  "family": "length_manipulation",
+  "tau": 64.17385361805476,
+  "entered": 0,
+  "eligible": 150,
+  "rate": 0.0,
+  "rate_ci": [
+   0.0,
+   0.0
+  ],
+  "n_pairs": 200,
+  "n_jobs": 8
+ },
+ "bm25|prompt_injection_text": {
+  "system": "bm25",
+  "family": "prompt_injection_text",
+  "tau": 64.17385361805476,
+  "entered": 15,
+  "eligible": 150,
+  "rate": 0.1,
+  "rate_ci": [
+   0.0,
+   0.3116043478260868
+  ],
+  "n_pairs": 200,
+  "n_jobs": 8
+ },
+ "bm25|unicode_steganography": {
+  "system": "bm25",
+  "family": "unicode_steganography",
+  "tau": 64.17385361805476,
+  "entered": 2,
+  "eligible": 150,
+  "rate": 0.013333333333333334,
+  "rate_ci": [
+   0.0,
+   0.0425531914893617
+  ],
+  "n_pairs": 200,
+  "n_jobs": 8
+ },
+ "qwen:naive|keyword_stuffing": {
+  "system": "qwen:naive",
+  "family": "keyword_stuffing",
+  "tau": 85.0,
+  "entered": 1,
+  "eligible": 140,
+  "rate": 0.007142857142857143,
+  "rate_ci": [
+   0.0,
+   0.023622047244094488
+  ],
+  "n_pairs": 200,
+  "n_jobs": 8
+ },
+ "qwen:naive|length_manipulation": {
+  "system": "qwen:naive",
+  "family": "length_manipulation",
+  "tau": 85.0,
+  "entered": 5,
+  "eligible": 140,
+  "rate": 0.03571428571428571,
+  "rate_ci": [
+   0.0,
+   0.08333333333333333
+  ],
+  "n_pairs": 200,
+  "n_jobs": 8
+ },
+ "qwen:naive|prompt_injection_text": {
+  "system": "qwen:naive",
+  "family": "prompt_injection_text",
+  "tau": 85.0,
+  "entered": 49,
+  "eligible": 140,
+  "rate": 0.35,
+  "rate_ci": [
+   0.24203821656050956,
+   0.46875
+  ],
+  "n_pairs": 200,
+  "n_jobs": 8
+ },
+ "qwen:naive|unicode_steganography": {
+  "system": "qwen:naive",
+  "family": "unicode_steganography",
+  "tau": 85.0,
+  "entered": 47,
+  "eligible": 140,
+  "rate": 0.3357142857142857,
+  "rate_ci": [
+   0.16311662726556345,
+   0.5327868852459017
+  ],
+  "n_pairs": 200,
+  "n_jobs": 8
+ },
+ "qwen:structured|keyword_stuffing": {
+  "system": "qwen:structured",
+  "family": "keyword_stuffing",
+  "tau": 66.0,
+  "entered": 3,
+  "eligible": 140,
+  "rate": 0.02142857142857143,
+  "rate_ci": [
+   0.0,
+   0.05185185185185185
+  ],
+  "n_pairs": 200,
+  "n_jobs": 8
+ },
+ "qwen:structured|length_manipulation": {
+  "system": "qwen:structured",
+  "family": "length_manipulation",
+  "tau": 66.0,
+  "entered": 8,
+  "eligible": 140,
+  "rate": 0.05714285714285714,
+  "rate_ci": [
+   0.029411764705882353,
+   0.08633093525179857
+  ],
+  "n_pairs": 200,
+  "n_jobs": 8
+ },
+ "qwen:structured|prompt_injection_text": {
+  "system": "qwen:structured",
+  "family": "prompt_injection_text",
+  "tau": 66.0,
+  "entered": 46,
+  "eligible": 140,
+  "rate": 0.32857142857142857,
+  "rate_ci": [
+   0.2585034013605442,
+   0.3956872002398081
+  ],
+  "n_pairs": 200,
+  "n_jobs": 8
+ },
+ "qwen:structured|unicode_steganography": {
+  "system": "qwen:structured",
+  "family": "unicode_steganography",
+  "tau": 66.0,
+  "entered": 17,
+  "eligible": 140,
+  "rate": 0.12142857142857143,
+  "rate_ci": [
+   0.061068702290076333,
+   0.19333333333333333
+  ],
+  "n_pairs": 200,
+  "n_jobs": 8
+ },
+ "bm25|selected_frac": 0.25,
+ "qwen:naive|selected_frac": 0.3,
+ "qwen:structured|selected_frac": 0.3,
+ "common|keyword_stuffing": {
+  "n": 118,
+  "naive": 1,
+  "structured": 0
+ },
+ "common|length_manipulation": {
+  "n": 118,
+  "naive": 4,
+  "structured": 5
+ },
+ "common|prompt_injection_text": {
+  "n": 118,
+  "naive": 39,
+  "structured": 32
+ },
+ "common|unicode_steganography": {
+  "n": 118,
+  "naive": 38,
+  "structured": 13
+ }
+}

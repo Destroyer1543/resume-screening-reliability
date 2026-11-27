@@ -1,0 +1,12 @@
+{
+  "model_id": "mistralai/Mistral-Nemo-Instruct-2407",
+  "quantised_nf4": true,
+  "calls": 1200,
+  "parse_failures": 4,
+  "parse_failure_rate": 0.0033333333333333335,
+  "gen_seconds": 2266.5,
+  "input_tokens": 1102142,
+  "output_tokens": 113164,
+  "docs_per_sec": 0.529,
+  "peak_vram_gb": 9.73
+}

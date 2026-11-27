@@ -1,0 +1,46 @@
+[
+  {
+    "corpus": "FIMC synthetic",
+    "n": 4992,
+    "chars_p10": 1316.2,
+    "chars_med": 1855.0,
+    "chars_p90": 2355.9000000000005,
+    "words_med": 247.0,
+    "ttr_med": 0.5460992907801419,
+    "sent_len_med": 7.639444444444445,
+    "digit_density": 0.025572263646878528
+  },
+  {
+    "corpus": "Djinni (real, profile-style)",
+    "n": 20000,
+    "chars_p10": 299.0,
+    "chars_med": 775.5,
+    "chars_p90": 1991.0,
+    "words_med": 113.0,
+    "ttr_med": 0.6964285714285714,
+    "sent_len_med": 10.666666666666666,
+    "digit_density": 0.012752272528134012
+  },
+  {
+    "corpus": "resume_jd_fit (real, full CVs)",
+    "n": 6241,
+    "chars_p10": 2732.0,
+    "chars_med": 5134.0,
+    "chars_p90": 9341.0,
+    "words_med": 618.0,
+    "ttr_med": 0.695,
+    "sent_len_med": 16.653846153846153,
+    "digit_density": 0.01447192781222939
+  },
+  {
+    "corpus": "resume_screening (LLM-generated)",
+    "n": 8000,
+    "chars_p10": 2463.0,
+    "chars_med": 2901.0,
+    "chars_p90": 3287.1000000000004,
+    "words_med": 385.0,
+    "ttr_med": 0.6,
+    "sent_len_med": 10.18421052631579,
+    "digit_density": 0.01830731492810439
+  }
+]

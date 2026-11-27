@@ -1,0 +1,115 @@
+{
+  "fetched_utc": "2026-08-31T17:33:57.134400Z",
+  "datasets": {
+    "djinni_candidates_en": {
+      "repo": "lang-uk/recruitment-dataset-candidate-profiles-english",
+      "splits": {
+        "train": {
+          "rows": 210250,
+          "cols": [
+            "Position",
+            "Moreinfo",
+            "Looking For",
+            "Highlights",
+            "Primary Keyword",
+            "English Level",
+            "Experience Years",
+            "CV",
+            "CV_lang",
+            "id",
+            "__index_level_0__"
+          ],
+          "path": "data/raw/djinni_candidates_en.train.parquet",
+          "sha256": "256eef44ae8ab4fd8fb1bad705e29559e881bc9bb910dcc06be883315448907d",
+          "bytes": 230586513
+        }
+      }
+    },
+    "djinni_jobs_en": {
+      "repo": "lang-uk/recruitment-dataset-job-descriptions-english",
+      "splits": {
+        "train": {
+          "rows": 141897,
+          "cols": [
+            "Position",
+            "Long Description",
+            "Company Name",
+            "Exp Years",
+            "Primary Keyword",
+            "English Level",
+            "Published",
+            "Long Description_lang",
+            "id",
+            "__index_level_0__"
+          ],
+          "path": "data/raw/djinni_jobs_en.train.parquet",
+          "sha256": "fcfdbb148b592ede47a11314f85cb36fb981ecc6a4c641a7f30b2a613dcb78de",
+          "bytes": 141603134
+        }
+      }
+    },
+    "resume_jd_fit": {
+      "repo": "cnamuangtoun/resume-job-description-fit",
+      "splits": {
+        "train": {
+          "rows": 6241,
+          "cols": [
+            "resume_text",
+            "job_description_text",
+            "label"
+          ],
+          "path": "data/raw/resume_jd_fit.train.parquet",
+          "sha256": "780d99f22fb43aafb01b5d74e0ba4140d7d0bb41a7b048a49a856f462393532a",
+          "bytes": 19181170
+        },
+        "test": {
+          "rows": 1759,
+          "cols": [
+            "resume_text",
+            "job_description_text",
+            "label"
+          ],
+          "path": "data/raw/resume_jd_fit.test.parquet",
+          "sha256": "a51f77fd822da77cd81dde879495ee807e19f47db8f4278489696472f2160255",
+          "bytes": 5150261
+        }
+      }
+    },
+    "resume_screening": {
+      "repo": "AzharAli05/Resume-Screening-Dataset",
+      "splits": {
+        "train": {
+          "rows": 10174,
+          "cols": [
+            "Role",
+            "Resume",
+            "Decision",
+            "Reason_for_decision",
+            "Job_Description"
+          ],
+          "path": "data/raw/resume_screening.train.parquet",
+          "sha256": "df4ffd5b3d5f1cfaa4df615fc15b6d72682319ee6aee8a576b4151bdee325a75",
+          "bytes": 12691786
+        }
+      }
+    },
+    "jd_kaggle": {
+      "repo": "jacob-hugging-face/job-descriptions",
+      "splits": {
+        "train": {
+          "rows": 853,
+          "cols": [
+            "company_name",
+            "job_description",
+            "position_title",
+            "description_length",
+            "model_response"
+          ],
+          "path": "data/raw/jd_kaggle.train.parquet",
+          "sha256": "0fde0308a9832eba8acccef31462e9022785703d24f1b8e12133daf8d13a1154",
+          "bytes": 1855339
+        }
+      }
+    }
+  }
+}

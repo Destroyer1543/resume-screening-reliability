@@ -1,0 +1,13 @@
+{
+  "n_rows": 1392,
+  "parsers": [
+    "pymupdf",
+    "pymupdf_raw",
+    "pdftotext",
+    "pypdf",
+    "pdfplumber",
+    "with_metadata",
+    "ocr"
+  ],
+  "runtime_s": 5817.164320468903
+}
